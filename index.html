@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>山海拾味记 · 从生图到成片</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><strong>◩　AIGC 影像课</strong><button onclick="show(10)">49 张图与提示词 ↗</button></header>
+<main>
+<div class="hero">
+<span>LibTV 实战　/　10 课　·　16 段分镜</span>
+<h1>山海拾味记</h1>
+<p>从一张炊烟图开始，画出灶房、家人和一桌团圆饭。每做完一组图，就用它们拍一个镜头。</p>
+<div class="row"><button onclick="show(0)">从第 1 张图开始　↓</button><button class="ghost" onclick="demo()">▶　看示范剪辑</button></div>
+</div>
+<details class="basics" open>
+<summary>第一次生图？先准备一张空白画布</summary>
+<ol>
+<li><b>建画布。</b>登录 <a href="https://www.libtv.com/" target="_blank" rel="noopener">LibTV ↗</a>，新建空白画布。在「添加节点」里选图片。一个图片节点只做一张图，先别添加视频。</li>
+<li><b>选设置。</b>本课用横版 <strong>16:9</strong> 的参考图。先选一个支持文字和参考图的图片模型，每次先试 1 张。同一组尽量用同一模型。原图的模型和参数未确认。</li>
+<li><b>看每一步的输入。</b>写着「文生图」就让参考区空着。写着「参考生图」就从前面的图片节点连线，或把已存的图片上传到参考区。按顺序核对缩略图，再粘贴这一步的提示词。若需引用素材，用 @ 选择对应缩略图。</li>
+<li><b>生成并留底。</b>先看积分消耗，再生成。对照示例下的检查项，合格就按图号命名并保存。没通过时只改一个问题，保留原来满意的版本。</li>
+</ol>
+<p>图片提示词和接图顺序根据原图、分镜和画布文字整理，适合跟练。示例图供对照，不要求生成得一模一样。<a href="生图跟练手册.txt" download>下载整套生图手册 ↓</a></p>
+</details>
+<div class="layout"><aside id="nav" aria-label="课程目录"></aside><section id="lesson"></section></div>
+</main>
+<dialog id="modal" aria-labelledby="heading"><div class="row"><strong id="heading"></strong><button onclick="modal.close()">关闭 ×</button></div><div id="body"></div></dialog>
+<script src="data.js"></script><script src="lessons.js"></script><script src="recipes.js"></script><script src="course.js"></script>
+</body></html>
